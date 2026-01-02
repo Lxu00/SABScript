@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/Ochew2i0rzZU9nq0/raw", true))()
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/ouUmUryVb8mMzVOi/raw", true))()
